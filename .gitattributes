@@ -1,0 +1,5 @@
+# Expected outputs are compared byte-for-byte; scripts must keep LF.
+* text=auto
+*.sh text eol=lf
+programs/expected/* text eol=lf
+*.elf binary

@@ -1,0 +1,30 @@
+# CMake build trees
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# Objects and binaries
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.pdb
+
+# Sample program outputs
+# programs/*.elf are committed on purpose (prebuilt samples, no toolchain needed)
+programs/*.dump
+programs/*.map
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/settings.local.json
